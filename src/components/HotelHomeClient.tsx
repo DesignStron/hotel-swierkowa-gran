@@ -685,13 +685,23 @@ export function HotelHomeClient({
             </div>
           </div>
         </div>
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 mt-10 pt-6 border-t border-black/[0.08] flex flex-wrap justify-between gap-2 text-[12px] text-[#78716c]">
+        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 mt-10 pt-6 border-t border-black/[0.08] flex flex-wrap items-center justify-between gap-3 text-[12px] text-[#78716c]">
           <span>© 2026 Hotel Świerkowa Grań · Strona demo</span>
-          <span>
-            {initialConfig
-              ? "Połączono z DesignStron CRM"
-              : "Tryb podglądu — połącz z DesignStron CRM"}
-          </span>
+          <div className="flex flex-wrap items-center gap-5">
+            <span>
+              {initialConfig
+                ? "Połączono z DesignStron CRM"
+                : "Tryb podglądu — połącz z DesignStron CRM"}
+            </span>
+            <a
+              href="https://designstron.pl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#1c1917] hover:text-[#1b3b36] transition-colors font-medium"
+            >
+              Realizacja: DesignStron.pl ↗
+            </a>
+          </div>
         </div>
       </footer>
 
